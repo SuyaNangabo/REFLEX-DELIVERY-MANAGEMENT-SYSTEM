@@ -1,0 +1,366 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap");
+:root {
+  --ink: #18211e;
+  --muted: #78837d;
+  --paper: #f5f4ef;
+  --line: #dfe2da;
+  --lime: #c9ef55;
+  --orange: #ee8c57;
+  --white: #fff;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Manrope, sans-serif;
+}
+aside {
+  position: fixed;
+  width: 250px;
+  height: 100vh;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+}
+.brand {
+  font-size: 27px;
+  font-weight: 800;
+}
+.brand b {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  margin-right: 8px;
+  background: var(--lime);
+  color: var(--ink);
+  border-radius: 8px;
+}
+.eyebrow {
+  font: 500 11px "DM Mono";
+  letter-spacing: 1.5px;
+  color: var(--muted);
+}
+aside .eyebrow {
+  margin-top: 70px;
+}
+nav {
+  display: grid;
+  gap: 8px;
+}
+.nav {
+  border: 0;
+  background: transparent;
+  color: #aab5ae;
+  text-align: left;
+  padding: 14px 12px;
+  border-radius: 7px;
+  font: 600 14px Manrope;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+.nav span {
+  font: 11px "DM Mono";
+  opacity: 0.5;
+}
+.nav.active,
+.nav:hover {
+  background: #2c3631;
+  color: #fff;
+}
+.side-note {
+  margin-top: auto;
+  border-top: 1px solid #3c4641;
+  padding-top: 18px;
+  color: #9aa59f;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.side-note strong {
+  color: var(--lime);
+}
+main {
+  max-width: 1200px;
+  margin-left: 250px;
+  padding: 38px 6vw;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 24px;
+}
+header .eyebrow {
+  margin: 0 0 8px;
+}
+h1 {
+  font-size: 18px;
+  margin: 0;
+}
+.online {
+  color: #6b9d73;
+  font: 11px "DM Mono";
+  padding-top: 6px;
+}
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  padding: 52px 0 38px;
+}
+.hero h2 {
+  font-size: 48px;
+  line-height: 1.04;
+  letter-spacing: -2px;
+  margin: 10px 0 0;
+}
+.hero h2 i {
+  font-style: normal;
+  color: #87928c;
+}
+.primary {
+  border: 0;
+  background: var(--ink);
+  color: white;
+  border-radius: 5px;
+  padding: 14px 20px;
+  font: 700 13px Manrope;
+  cursor: pointer;
+}
+.primary:hover {
+  background: #3b4a42;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-block: 1px solid var(--line);
+  margin-bottom: 45px;
+}
+.stats div {
+  padding: 20px 24px;
+  border-right: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+}
+.stats div:last-child {
+  border: 0;
+}
+.stats strong {
+  display: block;
+  color: var(--ink);
+  font-size: 27px;
+  margin-top: 8px;
+}
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.heading h3 {
+  font-size: 16px;
+}
+.heading small {
+  color: var(--muted);
+  font: 11px "DM Mono";
+}
+.card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 19px 20px;
+  margin: 9px 0;
+  display: grid;
+  grid-template-columns: 1.3fr 1.2fr 0.8fr auto;
+  gap: 18px;
+  align-items: center;
+}
+.card strong {
+  font-size: 14px;
+}
+.card small,
+.card .item {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 400;
+  margin-top: 5px;
+}
+.status {
+  font: 500 10px "DM Mono";
+  text-transform: uppercase;
+}
+.status:before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--orange);
+  margin-right: 7px;
+}
+.status.Assigned:before {
+  background: #d6b73d;
+}
+.status.Picked:before {
+  background: #5d9fca;
+}
+.status.Delivered:before {
+  background: #72ba77;
+}
+.card button {
+  border: 1px solid var(--line);
+  background: transparent;
+  border-radius: 4px;
+  padding: 9px 12px;
+  font: 600 11px Manrope;
+  cursor: pointer;
+}
+.card button:hover {
+  background: var(--ink);
+  color: #fff;
+}
+.empty {
+  border: 1px dashed #c7cec5;
+  padding: 35px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+.big-number {
+  text-align: right;
+}
+.big-number strong {
+  display: block;
+  font-size: 36px;
+}
+.big-number small,
+.rider small {
+  font: 11px "DM Mono";
+  color: var(--muted);
+}
+.rider {
+  background: var(--lime);
+  padding: 12px 20px;
+  border-radius: 5px;
+  font: 700 13px "DM Mono";
+  line-height: 1.5;
+}
+dialog {
+  border: 0;
+  border-radius: 8px;
+  padding: 0;
+  width: min(92vw, 470px);
+  box-shadow: 0 20px 70px #18211e33;
+}
+dialog::backdrop {
+  background: #18211e88;
+}
+form {
+  padding: 34px;
+}
+form h2 {
+  font-size: 29px;
+  margin: 0 0 25px;
+}
+label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  margin: 15px 0;
+}
+input {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-top: 7px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  font: 14px Manrope;
+}
+.close {
+  float: right;
+  border: 0;
+  background: transparent;
+  font-size: 28px;
+  color: var(--muted);
+  cursor: pointer;
+}
+.full {
+  width: 100%;
+  margin-top: 10px;
+}
+@media (max-width: 720px) {
+  aside {
+    position: static;
+    width: auto;
+    height: auto;
+    padding: 20px;
+  }
+  aside .eyebrow,
+  .side-note {
+    display: none;
+  }
+  nav {
+    display: flex;
+    margin-top: 20px;
+  }
+  .nav {
+    flex: 1;
+    font-size: 11px;
+    padding: 10px 8px;
+  }
+  .nav span {
+    display: none;
+  }
+  main {
+    margin: 0;
+    padding: 24px 20px;
+  }
+  .online {
+    font-size: 0;
+  }
+  .online:first-letter {
+    font-size: 12px;
+  }
+  .hero {
+    padding: 36px 0 28px;
+    align-items: start;
+    gap: 15px;
+  }
+  .hero h2 {
+    font-size: 35px;
+  }
+  .primary {
+    padding: 12px 13px;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+  .stats {
+    margin-bottom: 32px;
+  }
+  .stats div {
+    padding: 15px 10px;
+    font-size: 10px;
+  }
+  .stats strong {
+    font-size: 22px;
+  }
+  .card {
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+  }
+  .card .address {
+    grid-column: 1/-1;
+  }
+  .card button {
+    grid-column: 2;
+    grid-row: 2;
+  }
+}

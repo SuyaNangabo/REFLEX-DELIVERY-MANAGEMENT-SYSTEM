@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Reflex | Delivery Desk</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <aside>
+      <div class="brand"><b>R</b> reflex</div>
+      <p class="eyebrow">DELIVERY DESK</p>
+      <nav>
+        <button class="nav active" data-role="retailer">
+          Retailer <span>01</span></button
+        ><button class="nav" data-role="dispatcher">
+          Dispatcher <span>02</span></button
+        ><button class="nav" data-role="rider">Rider <span>03</span></button>
+      </nav>
+      <p class="side-note">
+        <strong>One shared view.</strong><br />Less calling. More delivering.
+      </p>
+    </aside>
+    <main>
+      <header>
+        <div>
+          <p class="eyebrow" id="today"></p>
+          <h1 id="title">Retailer dashboard</h1>
+        </div>
+        <small class="online">● Local system online</small>
+      </header>
+      <div id="notice" hidden></div>
+      <section id="retailer-view" class="view">
+        <div class="hero">
+          <div>
+            <p class="eyebrow">RETAILER WORKSPACE</p>
+            <h2>Log a delivery,<br /><i>keep it moving.</i></h2>
+          </div>
+          <button class="primary" id="new-delivery">+ New delivery</button>
+        </div>
+        <div class="stats">
+          <div>All deliveries<strong id="total">0</strong></div>
+          <div>Awaiting dispatch<strong id="pending">0</strong></div>
+          <div>Completed<strong id="complete">0</strong></div>
+        </div>
+        <div class="heading">
+          <h3>Recent deliveries</h3>
+          <small>Updated just now</small>
+        </div>
+        <div id="retailer-list"></div>
+      </section>
+      <section id="dispatcher-view" class="view" hidden>
+        <div class="hero">
+          <div>
+            <p class="eyebrow">DISPATCH CONTROL</p>
+            <h2>Put every order<br /><i>in good hands.</i></h2>
+          </div>
+          <div class="big-number">
+            <strong id="open">0</strong><small>open requests</small>
+          </div>
+        </div>
+        <div class="heading">
+          <h3>Requests queue</h3>
+          <small>Assign a rider to begin</small>
+        </div>
+        <div id="dispatcher-list"></div>
+      </section>
+      <section id="rider-view" class="view" hidden>
+        <div class="hero">
+          <div>
+            <p class="eyebrow">RIDER WORKSPACE</p>
+            <h2>Your route,<br /><i>at a glance.</i></h2>
+          </div>
+          <div class="rider">BRIAN<br /><small>Rider 01</small></div>
+        </div>
+        <div class="heading">
+          <h3>Assigned deliveries</h3>
+          <small>Move them forward</small>
+        </div>
+        <div id="rider-list"></div>
+      </section>
+    </main>
+    <dialog id="dialog">
+      <form id="delivery-form">
+        <button type="button" class="close" id="close">×</button>
+        <p class="eyebrow">NEW REQUEST</p>
+        <h2>Where should it go?</h2>
+        <label
+          >Customer name<input
+            name="customer_name"
+            required
+            placeholder="e.g. Jane Wanjiku" /></label
+        ><label
+          >Phone number<input
+            name="customer_phone"
+            required
+            placeholder="e.g. 0712 345 678" /></label
+        ><label
+          >Delivery address<input
+            name="delivery_address"
+            required
+            placeholder="e.g. Westlands, Nairobi" /></label
+        ><label
+          >Item description<input
+            name="item_description"
+            required
+            placeholder="e.g. Samsung A15 phone" /></label
+        ><button class="primary full">Create delivery</button>
+      </form>
+    </dialog>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
